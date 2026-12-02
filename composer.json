@@ -1,0 +1,29 @@
+{
+  "name": "beyonic/beyonic-php",
+  "description": "Beyonic PHP Library",
+  "keywords": [
+    "beyonic",
+    "mobile payments",
+    "mobile money",
+    "mpesa",
+    "api"
+  ],
+  "homepage": "http://onafriq.com",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Beyonic",
+      "homepage": "http://onafriq.com"
+    }
+  ],
+  "require": {
+    "php": ">=5.2",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*"
+  },
+  "autoload": {
+    "files": ["lib/Beyonic.php"],
+    "classmap": ["lib/Beyonic/"]
+  }
+}
